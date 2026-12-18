@@ -4,128 +4,128 @@
   {
    "hall": "shinkan",
    "name": "エスパス上野新館",
-   "total": 352487,
-   "ndays": 16,
+   "total": 296681,
+   "ndays": 17,
    "models": [
     {
      "model": "ネオアイムジャグラーEX",
-     "sa": 57420,
-     "dai_days": 528,
-     "days": 16
+     "sa": 55935,
+     "dai_days": 561,
+     "days": 17
     },
     {
      "model": "L戦国乙女5 業火を穿つ宿焔の双刃",
-     "sa": 56107,
-     "dai_days": 147,
-     "days": 16
-    },
-    {
-     "model": "マイジャグラーVI",
-     "sa": 46495,
-     "dai_days": 356,
-     "days": 16
-    },
-    {
-     "model": "マイジャグラーV",
-     "sa": 44910,
-     "dai_days": 332,
-     "days": 16
+     "sa": 55737,
+     "dai_days": 157,
+     "days": 17
     },
     {
      "model": "スマスロ 甲鉄城のカバネリ 海門決戦",
-     "sa": 41118,
-     "dai_days": 224,
-     "days": 16
+     "sa": 47978,
+     "dai_days": 238,
+     "days": 17
     },
     {
-     "model": "スマスロ 沖ドキ!DUO アンコール",
-     "sa": 37716,
-     "dai_days": 64,
-     "days": 16
+     "model": "マイジャグラーVI",
+     "sa": 45851,
+     "dai_days": 379,
+     "days": 17
+    },
+    {
+     "model": "マイジャグラーV",
+     "sa": 44010,
+     "dai_days": 352,
+     "days": 17
     },
     {
      "model": "スマスロ マギアレコード 魔法少女まどか☆マギカ外伝",
-     "sa": 36840,
-     "dai_days": 128,
-     "days": 16
+     "sa": 38296,
+     "dai_days": 136,
+     "days": 17
+    },
+    {
+     "model": "スマスロ 沖ドキ!DUO アンコール",
+     "sa": 35516,
+     "dai_days": 68,
+     "days": 17
     },
     {
      "model": "スマスロ 攻殻機動隊",
-     "sa": 33432,
-     "dai_days": 48,
-     "days": 16
+     "sa": 32751,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "スマスロ痛いのは嫌なので防御力に極振りしたいと思います。",
-     "sa": 28480,
-     "dai_days": 64,
-     "days": 16
-    },
-    {
-     "model": "L青春ブタ野郎はバニーガール先輩の夢を見ない",
-     "sa": 24704,
-     "dai_days": 64,
-     "days": 16
+     "sa": 30892,
+     "dai_days": 68,
+     "days": 17
     },
     {
      "model": "Lソードアート・オンライン",
-     "sa": 23772,
-     "dai_days": 64,
-     "days": 16
+     "sa": 23676,
+     "dai_days": 68,
+     "days": 17
+    },
+    {
+     "model": "L青春ブタ野郎はバニーガール先輩の夢を見ない",
+     "sa": 19112,
+     "dai_days": 68,
+     "days": 17
     },
     {
      "model": "スマスロ北斗の拳 転生の章2",
-     "sa": 21576,
-     "dai_days": 64,
-     "days": 16
+     "sa": 18204,
+     "dai_days": 68,
+     "days": 17
     },
     {
      "model": "L東京喰種",
-     "sa": 20748,
-     "dai_days": 208,
-     "days": 16
+     "sa": 18005,
+     "dai_days": 221,
+     "days": 17
     },
     {
      "model": "Lアズールレーン THE ANIMATION",
-     "sa": 18741,
-     "dai_days": 48,
-     "days": 16
-    },
-    {
-     "model": "沖ドキ！ＧＯＬＤ-30",
-     "sa": 13887,
-     "dai_days": 144,
-     "days": 16
+     "sa": 17250,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "スマスロモンキーターンV",
-     "sa": 13320,
-     "dai_days": 192,
-     "days": 16
+     "sa": 16800,
+     "dai_days": 204,
+     "days": 17
+    },
+    {
+     "model": "ファンキージャグラー２ＫＴ",
+     "sa": 13315,
+     "dai_days": 85,
+     "days": 17
+    },
+    {
+     "model": "Lパチスロ炎炎ノ消防隊2",
+     "sa": 13288,
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "パチスロ　ディスクアップ２",
-     "sa": 12536,
-     "dai_days": 64,
-     "days": 16
-    },
-    {
-     "model": "スマスロ モンスターハンターライズ:サンブレイク",
-     "sa": 12300,
-     "dai_days": 110,
-     "days": 16
+     "sa": 11744,
+     "dai_days": 68,
+     "days": 17
     },
     {
      "model": "L ＨＥＹ！エリートサラリーマン鏡",
-     "sa": 11940,
-     "dai_days": 48,
-     "days": 16
+     "sa": 11559,
+     "dai_days": 51,
+     "days": 17
     },
     {
-     "model": "新ハナビ",
-     "sa": 11480,
-     "dai_days": 32,
-     "days": 16
+     "model": "L魔法少女にあこがれて",
+     "sa": 11442,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "L戦国乙女４　戦乱に閃く炯眼の軍師",
@@ -140,220 +140,220 @@
      "days": 6
     },
     {
-     "model": "ハッピージャグラーＶＩＩＩ",
-     "sa": 10808,
-     "dai_days": 112,
-     "days": 16
-    },
-    {
-     "model": "ファンキージャグラー２ＫＴ",
-     "sa": 10780,
-     "dai_days": 80,
-     "days": 16
-    },
-    {
-     "model": "アレックス ブライト",
-     "sa": 9174,
-     "dai_days": 32,
-     "days": 16
-    },
-    {
-     "model": "スマスロ サンダーV",
-     "sa": 9076,
-     "dai_days": 32,
-     "days": 16
-    },
-    {
-     "model": "Lアサルトリリィ",
-     "sa": 9048,
-     "dai_days": 20,
-     "days": 10
-    },
-    {
-     "model": "パチスロ　甲鉄城のカバネリ",
-     "sa": 8956,
-     "dai_days": 32,
-     "days": 16
+     "model": "新ハナビ",
+     "sa": 10790,
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "スマスロ ハナビ",
-     "sa": 8763,
-     "dai_days": 48,
-     "days": 16
-    },
-    {
-     "model": "L魔法少女にあこがれて",
-     "sa": 8718,
-     "dai_days": 48,
-     "days": 16
+     "sa": 10269,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "スマスロ スーパーブラックジャック",
-     "sa": 7952,
-     "dai_days": 32,
-     "days": 16
+     "sa": 10150,
+     "dai_days": 34,
+     "days": 17
     },
     {
-     "model": "Lパチスロ炎炎ノ消防隊2",
-     "sa": 7182,
-     "dai_days": 32,
-     "days": 16
+     "model": "スマスロ モンスターハンターライズ:サンブレイク",
+     "sa": 10130,
+     "dai_days": 115,
+     "days": 17
     },
     {
-     "model": "ゴーゴージャグラー３",
-     "sa": 6850,
-     "dai_days": 160,
-     "days": 16
+     "model": "ハッピージャグラーＶＩＩＩ",
+     "sa": 9352,
+     "dai_days": 119,
+     "days": 17
+    },
+    {
+     "model": "スマスロ サンダーV",
+     "sa": 8886,
+     "dai_days": 34,
+     "days": 17
+    },
+    {
+     "model": "アレックス ブライト",
+     "sa": 8090,
+     "dai_days": 34,
+     "days": 17
+    },
+    {
+     "model": "Lアサルトリリィ",
+     "sa": 7962,
+     "dai_days": 22,
+     "days": 11
+    },
+    {
+     "model": "パチスロ　甲鉄城のカバネリ",
+     "sa": 7664,
+     "dai_days": 34,
+     "days": 17
+    },
+    {
+     "model": "沖ドキ！ＧＯＬＤ-30",
+     "sa": 7650,
+     "dai_days": 153,
+     "days": 17
     },
     {
      "model": "戦国コレクション6",
-     "sa": 6239,
-     "dai_days": 61,
-     "days": 16
-    },
-    {
-     "model": "L南国育ち SPECIAL",
-     "sa": 5166,
-     "dai_days": 32,
-     "days": 16
-    },
-    {
-     "model": "バーサスリヴァイズ",
-     "sa": 4599,
-     "dai_days": 48,
-     "days": 16
-    },
-    {
-     "model": "この素晴らしい世界に祝福を！",
-     "sa": 4170,
-     "dai_days": 48,
-     "days": 16
+     "sa": 6050,
+     "dai_days": 64,
+     "days": 17
     },
     {
      "model": "ジャグラーガールズSS",
-     "sa": 3955,
-     "dai_days": 80,
-     "days": 16
+     "sa": 5785,
+     "dai_days": 85,
+     "days": 17
     },
     {
-     "model": "Lパチスロ喰霊-零-Re",
-     "sa": 3375,
-     "dai_days": 38,
-     "days": 16
+     "model": "バーサスリヴァイズ",
+     "sa": 4713,
+     "dai_days": 51,
+     "days": 17
     },
     {
-     "model": "ミスタージャグラー",
-     "sa": 3108,
-     "dai_days": 48,
+     "model": "スロットVivy‐Fluorite Eye’s Song‐",
+     "sa": 4545,
+     "dai_days": 51,
+     "days": 17
+    },
+    {
+     "model": "A-SLOT+ ディスクアップ ULTRAREMIX",
+     "sa": 4404,
+     "dai_days": 32,
      "days": 16
     },
     {
      "model": "交響詩篇エウレカセブン HI-EVOLUTION ZERO TYPE-ART",
-     "sa": 2942,
-     "dai_days": 32,
-     "days": 16
-    },
-    {
-     "model": "スロットVivy‐Fluorite Eye’s Song‐",
-     "sa": 2829,
-     "dai_days": 48,
-     "days": 16
-    },
-    {
-     "model": "Lパチスロ革命機ヴァルヴレイヴ2",
-     "sa": 2724,
-     "dai_days": 48,
-     "days": 16
-    },
-    {
-     "model": "A-SLOT+ ディスクアップ ULTRAREMIX",
-     "sa": 2090,
-     "dai_days": 30,
-     "days": 15
-    },
-    {
-     "model": "マジカルハロウィン　～Trick or Treat!～",
-     "sa": 430,
-     "dai_days": 32,
-     "days": 16
-    },
-    {
-     "model": "モグモグ風林火山 大海戦の巻",
-     "sa": -232,
-     "dai_days": 32,
-     "days": 16
+     "sa": 4060,
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "スロット ワールドダイスター",
-     "sa": -423,
-     "dai_days": 48,
-     "days": 16
+     "sa": 3807,
+     "dai_days": 51,
+     "days": 17
+    },
+    {
+     "model": "この素晴らしい世界に祝福を！",
+     "sa": 3393,
+     "dai_days": 51,
+     "days": 17
+    },
+    {
+     "model": "Lパチスロ喰霊-零-Re",
+     "sa": 2283,
+     "dai_days": 40,
+     "days": 17
+    },
+    {
+     "model": "ミスタージャグラー",
+     "sa": 1728,
+     "dai_days": 51,
+     "days": 17
+    },
+    {
+     "model": "L南国育ち SPECIAL",
+     "sa": 662,
+     "dai_days": 34,
+     "days": 17
+    },
+    {
+     "model": "マジカルハロウィン　～Trick or Treat!～",
+     "sa": 434,
+     "dai_days": 34,
+     "days": 17
+    },
+    {
+     "model": "ゴーゴージャグラー３",
+     "sa": 120,
+     "dai_days": 170,
+     "days": 17
     },
     {
      "model": "スマスロゼーガペインETR",
-     "sa": -954,
-     "dai_days": 30,
-     "days": 10
-    },
-    {
-     "model": "Lスマスロ北斗の拳",
-     "sa": -1490,
-     "dai_days": 94,
-     "days": 16
+     "sa": -132,
+     "dai_days": 33,
+     "days": 11
     },
     {
      "model": "スマスロ新鬼武者3",
-     "sa": -1528,
-     "dai_days": 32,
-     "days": 16
+     "sa": -2820,
+     "dai_days": 34,
+     "days": 17
+    },
+    {
+     "model": "Lスマスロ北斗の拳",
+     "sa": -2953,
+     "dai_days": 101,
+     "days": 17
     },
     {
      "model": "スマスロ タコスロ",
-     "sa": -1968,
-     "dai_days": 32,
-     "days": 16
-    },
-    {
-     "model": "スマスロ化物語",
-     "sa": -4754,
-     "dai_days": 32,
-     "days": 16
+     "sa": -3454,
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "スマスロ ラグナドール",
-     "sa": -4836,
-     "dai_days": 48,
-     "days": 16
+     "sa": -3621,
+     "dai_days": 51,
+     "days": 17
     },
     {
-     "model": "スマスロ リコリス・リコイル",
-     "sa": -6959,
-     "dai_days": 94,
-     "days": 16
+     "model": "モグモグ風林火山 大海戦の巻",
+     "sa": -3728,
+     "dai_days": 34,
+     "days": 17
+    },
+    {
+     "model": "Lパチスロ革命機ヴァルヴレイヴ2",
+     "sa": -4158,
+     "dai_days": 51,
+     "days": 17
+    },
+    {
+     "model": "スマスロ化物語",
+     "sa": -5148,
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "ウルトラミラクルジャグラー",
-     "sa": -8139,
-     "dai_days": 48,
-     "days": 16
+     "sa": -9330,
+     "dai_days": 51,
+     "days": 17
     },
     {
-     "model": "Lパチスロ ゴジラ対エヴァンゲリオン2",
-     "sa": -8454,
-     "dai_days": 96,
-     "days": 16
+     "model": "スマスロ リコリス・リコイル",
+     "sa": -10031,
+     "dai_days": 98,
+     "days": 17
     },
     {
      "model": "スマスロ 東京リベンジャーズ",
-     "sa": -10872,
-     "dai_days": 48,
-     "days": 16
+     "sa": -10962,
+     "dai_days": 51,
+     "days": 17
+    },
+    {
+     "model": "Lパチスロ ゴジラ対エヴァンゲリオン2",
+     "sa": -11124,
+     "dai_days": 102,
+     "days": 17
     },
     {
      "model": "キングハナハナ-30",
-     "sa": -11886,
-     "dai_days": 48,
-     "days": 16
+     "sa": -12873,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "Lパチスロ彼女、お借りします",
@@ -363,161 +363,161 @@
     },
     {
      "model": "スマスロ とある魔術の禁書目録2",
-     "sa": -13631,
-     "dai_days": 54,
-     "days": 16
-    },
-    {
-     "model": "スロット ソードアート・オンラインⅡ",
-     "sa": -16965,
-     "dai_days": 208,
-     "days": 16
+     "sa": -13514,
+     "dai_days": 57,
+     "days": 17
     },
     {
      "model": "Lソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
-     "sa": -22588,
-     "dai_days": 64,
-     "days": 16
+     "sa": -23672,
+     "dai_days": 68,
+     "days": 17
     },
     {
      "model": "沖ドキ!ゴージャス 30Φ",
-     "sa": -24489,
-     "dai_days": 48,
-     "days": 16
+     "sa": -25881,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "L聖闘士星矢 黄金十二宮",
-     "sa": -25284,
-     "dai_days": 64,
-     "days": 16
+     "sa": -26964,
+     "dai_days": 68,
+     "days": 17
     },
     {
      "model": "スマスロ快盗天使ツインエンジェル2",
-     "sa": -29805,
-     "dai_days": 30,
-     "days": 10
+     "sa": -29589,
+     "dai_days": 33,
+     "days": 11
+    },
+    {
+     "model": "スロット ソードアート・オンラインⅡ",
+     "sa": -32721,
+     "dai_days": 221,
+     "days": 17
     },
     {
      "model": "押忍!番長番付",
-     "sa": -39070,
-     "dai_days": 100,
-     "days": 10
-    },
-    {
-     "model": "真打 吉宗",
-     "sa": -42078,
-     "dai_days": 96,
-     "days": 16
+     "sa": -32800,
+     "dai_days": 110,
+     "days": 11
     },
     {
      "model": "スマスロ獣王",
-     "sa": -43566,
-     "dai_days": 96,
-     "days": 16
+     "sa": -40728,
+     "dai_days": 102,
+     "days": 17
     },
     {
      "model": "スマスロ ミリオンゴッド-神々の軌跡-",
-     "sa": -43640,
-     "dai_days": 160,
-     "days": 16
+     "sa": -50190,
+     "dai_days": 170,
+     "days": 17
+    },
+    {
+     "model": "真打 吉宗",
+     "sa": -50856,
+     "dai_days": 102,
+     "days": 17
     }
    ]
   },
   {
    "hall": "honkan",
    "name": "エスパス上野本館",
-   "total": 193099,
-   "ndays": 16,
+   "total": 127121,
+   "ndays": 17,
    "models": [
     {
      "model": "マイジャグラーV",
-     "sa": 96827,
-     "dai_days": 390,
-     "days": 16
+     "sa": 97739,
+     "dai_days": 414,
+     "days": 17
     },
     {
      "model": "マイジャグラーVI",
-     "sa": 85072,
-     "dai_days": 378,
-     "days": 16
+     "sa": 87904,
+     "dai_days": 402,
+     "days": 17
     },
     {
      "model": "スマスロ 沖ドキ!DUO アンコール",
-     "sa": 48156,
-     "dai_days": 64,
-     "days": 16
-    },
-    {
-     "model": "ゴーゴージャグラー３",
-     "sa": 45822,
-     "dai_days": 224,
-     "days": 16
-    },
-    {
-     "model": "スマスロ 甲鉄城のカバネリ 海門決戦",
-     "sa": 44625,
-     "dai_days": 240,
-     "days": 16
+     "sa": 47468,
+     "dai_days": 68,
+     "days": 17
     },
     {
      "model": "スマスロ マギアレコード 魔法少女まどか☆マギカ外伝",
-     "sa": 42582,
-     "dai_days": 96,
-     "days": 16
+     "sa": 45306,
+     "dai_days": 102,
+     "days": 17
     },
     {
-     "model": "Lパチスロ革命機ヴァルヴレイヴ2",
-     "sa": 33504,
-     "dai_days": 64,
-     "days": 16
+     "model": "ゴーゴージャグラー３",
+     "sa": 42784,
+     "dai_days": 238,
+     "days": 17
     },
     {
-     "model": "キングハナハナ-30",
-     "sa": 25500,
-     "dai_days": 160,
-     "days": 16
-    },
-    {
-     "model": "スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION",
-     "sa": 25275,
-     "dai_days": 48,
-     "days": 16
+     "model": "スマスロ 甲鉄城のカバネリ 海門決戦",
+     "sa": 39900,
+     "dai_days": 255,
+     "days": 17
     },
     {
      "model": "ネオアイムジャグラーEX",
-     "sa": 24024,
-     "dai_days": 416,
-     "days": 16
+     "sa": 31928,
+     "dai_days": 442,
+     "days": 17
     },
     {
-     "model": "Lスマスロ北斗の拳",
-     "sa": 20895,
-     "dai_days": 112,
-     "days": 16
+     "model": "Lパチスロ革命機ヴァルヴレイヴ2",
+     "sa": 30312,
+     "dai_days": 68,
+     "days": 17
+    },
+    {
+     "model": "キングハナハナ-30",
+     "sa": 27660,
+     "dai_days": 170,
+     "days": 17
+    },
+    {
+     "model": "スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION",
+     "sa": 24690,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "スマート沖スロ ニューキングハナハナV",
-     "sa": 20690,
-     "dai_days": 80,
-     "days": 16
+     "sa": 19210,
+     "dai_days": 85,
+     "days": 17
     },
     {
      "model": "ファンキージャグラー２ＫＴ",
-     "sa": 19944,
-     "dai_days": 128,
-     "days": 16
+     "sa": 18480,
+     "dai_days": 136,
+     "days": 17
+    },
+    {
+     "model": "Lスマスロ北斗の拳",
+     "sa": 17829,
+     "dai_days": 119,
+     "days": 17
     },
     {
      "model": "スマスロモンキーターンV",
-     "sa": 15624,
-     "dai_days": 96,
-     "days": 16
+     "sa": 16956,
+     "dai_days": 102,
+     "days": 17
     },
     {
      "model": "ミスタージャグラー",
-     "sa": 14949,
-     "dai_days": 48,
-     "days": 16
+     "sa": 14172,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "L虚構推理",
@@ -526,40 +526,34 @@
      "days": 6
     },
     {
-     "model": "L ToLOVEるダークネス TRANCE ver.8.7",
-     "sa": 12993,
-     "dai_days": 48,
-     "days": 16
+     "model": "スマスロ痛いのは嫌なので防御力に極振りしたいと思います。",
+     "sa": 11564,
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "ニューキングハナハナV‐30",
-     "sa": 12093,
-     "dai_days": 48,
-     "days": 16
+     "sa": 11109,
+     "dai_days": 51,
+     "days": 17
+    },
+    {
+     "model": "L ToLOVEるダークネス TRANCE ver.8.7",
+     "sa": 10800,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "ジャグラーガールズSS",
-     "sa": 11770,
-     "dai_days": 80,
-     "days": 16
-    },
-    {
-     "model": "スマスロ痛いのは嫌なので防御力に極振りしたいと思います。",
-     "sa": 10754,
-     "dai_days": 32,
-     "days": 16
-    },
-    {
-     "model": "真打 吉宗",
-     "sa": 10710,
-     "dai_days": 96,
-     "days": 16
+     "sa": 10585,
+     "dai_days": 85,
+     "days": 17
     },
     {
      "model": "L魔法少女にあこがれて",
-     "sa": 10146,
-     "dai_days": 48,
-     "days": 16
+     "sa": 9054,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "Lパチスロ革命機ヴァルヴレイヴ",
@@ -568,100 +562,100 @@
      "days": 6
     },
     {
-     "model": "スマスロ とある魔術の禁書目録2",
-     "sa": 7998,
-     "dai_days": 48,
-     "days": 16
-    },
-    {
      "model": "Lパチスロ喰霊-零-Re",
      "sa": 7754,
      "dai_days": 12,
      "days": 6
     },
     {
-     "model": "L青春ブタ野郎はバニーガール先輩の夢を見ない",
-     "sa": 5496,
-     "dai_days": 48,
-     "days": 16
+     "model": "真打 吉宗",
+     "sa": 7542,
+     "dai_days": 102,
+     "days": 17
+    },
+    {
+     "model": "スマスロ とある魔術の禁書目録2",
+     "sa": 5706,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "スマスロ リコリス・リコイル",
-     "sa": 5270,
-     "dai_days": 54,
-     "days": 16
+     "sa": 4379,
+     "dai_days": 57,
+     "days": 17
+    },
+    {
+     "model": "L青春ブタ野郎はバニーガール先輩の夢を見ない",
+     "sa": 4014,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "ハッピージャグラーＶＩＩＩ",
-     "sa": 2152,
-     "dai_days": 64,
-     "days": 16
+     "sa": 2176,
+     "dai_days": 68,
+     "days": 17
     },
     {
      "model": "スマスロ化物語",
-     "sa": 1804,
-     "dai_days": 32,
-     "days": 16
-    },
-    {
-     "model": "スマスロ タコスロ",
-     "sa": 686,
-     "dai_days": 32,
-     "days": 16
-    },
-    {
-     "model": "スマスロ 攻殻機動隊",
-     "sa": -484,
-     "dai_days": 64,
-     "days": 16
-    },
-    {
-     "model": "L戦国乙女5 業火を穿つ宿焔の双刃",
-     "sa": -672,
-     "dai_days": 128,
-     "days": 16
-    },
-    {
-     "model": "L聖闘士星矢 黄金十二宮",
-     "sa": -1041,
-     "dai_days": 48,
-     "days": 16
-    },
-    {
-     "model": "Lパチスロ炎炎ノ消防隊2",
-     "sa": -1143,
-     "dai_days": 48,
-     "days": 16
-    },
-    {
-     "model": "スマスロ ゴッドイーター リザレクション",
-     "sa": -1188,
-     "dai_days": 32,
-     "days": 16
+     "sa": 1518,
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "スマスロ北斗の拳 転生の章2",
-     "sa": -2584,
-     "dai_days": 64,
-     "days": 16
+     "sa": -172,
+     "dai_days": 68,
+     "days": 17
+    },
+    {
+     "model": "スマスロ 攻殻機動隊",
+     "sa": -876,
+     "dai_days": 68,
+     "days": 17
+    },
+    {
+     "model": "Lパチスロ炎炎ノ消防隊2",
+     "sa": -924,
+     "dai_days": 51,
+     "days": 17
+    },
+    {
+     "model": "スマスロ タコスロ",
+     "sa": -1210,
+     "dai_days": 34,
+     "days": 17
+    },
+    {
+     "model": "スマスロ ゴッドイーター リザレクション",
+     "sa": -1282,
+     "dai_days": 34,
+     "days": 17
+    },
+    {
+     "model": "L聖闘士星矢 黄金十二宮",
+     "sa": -1326,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "スマスロ ハナビ",
-     "sa": -3747,
-     "dai_days": 48,
-     "days": 16
+     "sa": -3537,
+     "dai_days": 51,
+     "days": 17
     },
     {
-     "model": "沖ドキ！BLACK",
-     "sa": -4328,
-     "dai_days": 64,
-     "days": 16
+     "model": "L戦国乙女5 業火を穿つ宿焔の双刃",
+     "sa": -3640,
+     "dai_days": 136,
+     "days": 17
     },
     {
-     "model": "Lアサルトリリィ",
-     "sa": -6718,
-     "dai_days": 20,
-     "days": 10
+     "model": "スマスロ ラグナドール",
+     "sa": -5448,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "スマスロ シャーマンキング",
@@ -670,136 +664,142 @@
      "days": 6
     },
     {
-     "model": "スマスロ ラグナドール",
-     "sa": -7854,
-     "dai_days": 48,
-     "days": 16
-    },
-    {
-     "model": "スマスロ獣王",
-     "sa": -7885,
-     "dai_days": 80,
-     "days": 16
-    },
-    {
-     "model": "L聖闘士星矢 海皇覚醒 CUSTOM EDITION",
-     "sa": -8022,
-     "dai_days": 48,
-     "days": 16
-    },
-    {
-     "model": "スマスロ サンダーV",
-     "sa": -8445,
-     "dai_days": 48,
-     "days": 16
+     "model": "スロット ワールドダイスター",
+     "sa": -7468,
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "L東京喰種",
-     "sa": -8736,
-     "dai_days": 256,
-     "days": 16
+     "sa": -8032,
+     "dai_days": 272,
+     "days": 17
     },
     {
-     "model": "スロット ワールドダイスター",
-     "sa": -8872,
-     "dai_days": 32,
-     "days": 16
+     "model": "Lアサルトリリィ",
+     "sa": -8104,
+     "dai_days": 22,
+     "days": 11
+    },
+    {
+     "model": "スマスロ サンダーV",
+     "sa": -8427,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "Lパチスロ ゴジラ対エヴァンゲリオン2",
-     "sa": -9624,
-     "dai_days": 96,
-     "days": 16
+     "sa": -9108,
+     "dai_days": 102,
+     "days": 17
     },
     {
-     "model": "Lソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
-     "sa": -10008,
-     "dai_days": 64,
-     "days": 16
+     "model": "沖ドキ！BLACK",
+     "sa": -9404,
+     "dai_days": 68,
+     "days": 17
     },
     {
      "model": "いざ！番長",
-     "sa": -12381,
-     "dai_days": 38,
-     "days": 16
+     "sa": -12273,
+     "dai_days": 40,
+     "days": 17
+    },
+    {
+     "model": "Lソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+     "sa": -12996,
+     "dai_days": 68,
+     "days": 17
+    },
+    {
+     "model": "L聖闘士星矢 海皇覚醒 CUSTOM EDITION",
+     "sa": -13113,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "Lアズールレーン THE ANIMATION",
-     "sa": -13014,
-     "dai_days": 32,
-     "days": 16
-    },
-    {
-     "model": "ウルトラミラクルジャグラー",
-     "sa": -13840,
-     "dai_days": 64,
-     "days": 16
-    },
-    {
-     "model": "スロットVivy‐Fluorite Eye’s Song‐",
-     "sa": -13897,
-     "dai_days": 38,
-     "days": 16
+     "sa": -13406,
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "戦国コレクション6",
      "sa": -13971,
-     "dai_days": 48,
-     "days": 16
+     "dai_days": 51,
+     "days": 17
+    },
+    {
+     "model": "スロットVivy‐Fluorite Eye’s Song‐",
+     "sa": -14283,
+     "dai_days": 40,
+     "days": 17
+    },
+    {
+     "model": "スマスロ獣王",
+     "sa": -16155,
+     "dai_days": 85,
+     "days": 17
+    },
+    {
+     "model": "ウルトラミラクルジャグラー",
+     "sa": -17620,
+     "dai_days": 68,
+     "days": 17
     },
     {
      "model": "スマスロ快盗天使ツインエンジェル2",
-     "sa": -19646,
-     "dai_days": 20,
-     "days": 10
+     "sa": -21234,
+     "dai_days": 22,
+     "days": 11
     },
     {
      "model": "チバリヨ2",
-     "sa": -22506,
-     "dai_days": 48,
-     "days": 16
-    },
-    {
-     "model": "押忍!番長番付",
-     "sa": -28070,
-     "dai_days": 100,
-     "days": 10
+     "sa": -23688,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "スマスロ モンスターハンターライズ:サンブレイク",
-     "sa": -28700,
-     "dai_days": 80,
-     "days": 16
+     "sa": -25255,
+     "dai_days": 85,
+     "days": 17
+    },
+    {
+     "model": "押忍!番長番付",
+     "sa": -27120,
+     "dai_days": 110,
+     "days": 11
     },
     {
      "model": "スマスロゼーガペインETR",
-     "sa": -34614,
-     "dai_days": 30,
-     "days": 10
-    },
-    {
-     "model": "スロット ソードアート・オンラインⅡ",
-     "sa": -40436,
-     "dai_days": 176,
-     "days": 16
+     "sa": -30396,
+     "dai_days": 33,
+     "days": 11
     },
     {
      "model": "スマスロ ミリオンゴッド-神々の軌跡-",
-     "sa": -41230,
-     "dai_days": 160,
-     "days": 16
+     "sa": -41290,
+     "dai_days": 170,
+     "days": 17
     },
     {
      "model": "沖ドキ！ＧＯＬＤ-30",
-     "sa": -42688,
-     "dai_days": 256,
-     "days": 16
+     "sa": -46016,
+     "dai_days": 272,
+     "days": 17
+    },
+    {
+     "model": "スロット ソードアート・オンラインⅡ",
+     "sa": -61292,
+     "dai_days": 187,
+     "days": 17
     },
     {
      "model": "沖ドキ!ゴージャス 30Φ",
-     "sa": -69020,
-     "dai_days": 112,
-     "days": 16
+     "sa": -77700,
+     "dai_days": 119,
+     "days": 17
     }
    ]
   },
@@ -1972,26 +1972,20 @@
   {
    "hall": "bigapple",
    "name": "ビッグアップル秋葉原",
-   "total": -1891,
-   "ndays": 16,
+   "total": -1994,
+   "ndays": 17,
    "models": [
     {
      "model": "A-SLOT+ ディスクアップ ULTRAREMIX",
      "sa": 2,
-     "dai_days": 32,
-     "days": 16
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "スマスロ マギアレコード 魔法少女まどか☆マギカ外伝",
      "sa": 0,
-     "dai_days": 480,
-     "days": 16
-    },
-    {
-     "model": "Lパチスロうみねこのなく頃に2",
-     "sa": 0,
-     "dai_days": 176,
-     "days": 16
+     "dai_days": 510,
+     "days": 17
     },
     {
      "model": "Lパチスロからくりサーカス2",
@@ -2008,14 +2002,8 @@
     {
      "model": "スマスロ快盗天使ツインエンジェル2",
      "sa": 0,
-     "dai_days": 120,
-     "days": 10
-    },
-    {
-     "model": "アニマルスロット ドッチ",
-     "sa": -2,
-     "dai_days": 32,
-     "days": 16
+     "dai_days": 132,
+     "days": 11
     },
     {
      "model": "Lパチスロガールズ＆パンツァー 最終章",
@@ -2026,8 +2014,14 @@
     {
      "model": "Lアズールレーン THE ANIMATION",
      "sa": -3,
-     "dai_days": 48,
-     "days": 16
+     "dai_days": 51,
+     "days": 17
+    },
+    {
+     "model": "L D4DJ Pachi-Slot Mix",
+     "sa": -4,
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "スマスロ スーパーブラックジャック",
@@ -2048,10 +2042,10 @@
      "days": 6
     },
     {
-     "model": "スマスロ タコスロ",
+     "model": "アニマルスロット ドッチ",
      "sa": -4,
-     "dai_days": 32,
-     "days": 16
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "クレアの秘宝伝～はじまりの扉と太陽の石～ボーナストリガーver.",
@@ -2062,20 +2056,14 @@
     {
      "model": "A-SLOT+異世界かるてっとBT",
      "sa": -5,
-     "dai_days": 38,
-     "days": 16
+     "dai_days": 40,
+     "days": 17
     },
     {
      "model": "アレックス ブライト",
      "sa": -6,
-     "dai_days": 48,
-     "days": 16
-    },
-    {
-     "model": "L D4DJ Pachi-Slot Mix",
-     "sa": -6,
-     "dai_days": 32,
-     "days": 16
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "Lタクトオーパス デスティニー",
@@ -2084,346 +2072,358 @@
      "days": 6
     },
     {
+     "model": "スマスロ タコスロ",
+     "sa": -6,
+     "dai_days": 34,
+     "days": 17
+    },
+    {
      "model": "この素晴らしい世界に祝福を！",
      "sa": -7,
-     "dai_days": 38,
-     "days": 16
-    },
-    {
-     "model": "Lスマスロ北斗の拳",
-     "sa": -8,
-     "dai_days": 32,
-     "days": 16
-    },
-    {
-     "model": "翔べ！ハーレムエース",
-     "sa": -8,
-     "dai_days": 32,
-     "days": 16
+     "dai_days": 40,
+     "days": 17
     },
     {
      "model": "Lラブ嬢3～Wご指名はいかがですか?～",
      "sa": -9,
-     "dai_days": 48,
-     "days": 16
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "Lソードアート・オンライン",
      "sa": -9,
-     "dai_days": 38,
-     "days": 16
+     "dai_days": 40,
+     "days": 17
     },
     {
      "model": "ウルトラミラクルジャグラー",
      "sa": -9,
-     "dai_days": 48,
-     "days": 16
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "Lパチスロ喰霊-零-Re",
      "sa": -10,
-     "dai_days": 70,
-     "days": 16
+     "dai_days": 74,
+     "days": 17
     },
     {
      "model": "SHAKE BONUS TRIGGER",
      "sa": -10,
-     "dai_days": 80,
-     "days": 16
+     "dai_days": 85,
+     "days": 17
     },
     {
-     "model": "L戦国乙女４　戦乱に閃く炯眼の軍師",
+     "model": "Lスマスロ北斗の拳",
      "sa": -10,
-     "dai_days": 32,
-     "days": 16
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "パチスロ見える子ちゃん",
      "sa": -10,
-     "dai_days": 32,
-     "days": 16
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "スマスロ アイドルマスター ミリオンライブ！ネクストプロローグ",
      "sa": -10,
-     "dai_days": 32,
-     "days": 16
+     "dai_days": 34,
+     "days": 17
+    },
+    {
+     "model": "翔べ！ハーレムエース",
+     "sa": -10,
+     "dai_days": 34,
+     "days": 17
+    },
+    {
+     "model": "Lパチスロうみねこのなく頃に2",
+     "sa": -11,
+     "dai_days": 187,
+     "days": 17
+    },
+    {
+     "model": "L戦国乙女４　戦乱に閃く炯眼の軍師",
+     "sa": -12,
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "A-SLOT+ この素晴らしい世界に祝福を！",
-     "sa": -10,
-     "dai_days": 32,
-     "days": 16
+     "sa": -12,
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "ゴーゴージャグラー３",
-     "sa": -10,
-     "dai_days": 32,
-     "days": 16
-    },
-    {
-     "model": "パチスロ戦国恋姫",
      "sa": -12,
-     "dai_days": 192,
-     "days": 16
-    },
-    {
-     "model": "マイジャグラーV",
-     "sa": -12,
-     "dai_days": 96,
-     "days": 16
-    },
-    {
-     "model": "ネオアイムジャグラーEX",
-     "sa": -12,
-     "dai_days": 48,
-     "days": 16
-    },
-    {
-     "model": "スマスロ とんでもスキルで異世界放浪メシ",
-     "sa": -14,
-     "dai_days": 32,
-     "days": 16
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "L南国育ち SPECIAL",
-     "sa": -14,
-     "dai_days": 32,
-     "days": 16
+     "sa": -12,
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "スマスロゼーガペインETR",
      "sa": -14,
-     "dai_days": 70,
-     "days": 10
+     "dai_days": 77,
+     "days": 11
     },
     {
      "model": "スマスロ 攻殻機動隊",
      "sa": -15,
-     "dai_days": 80,
-     "days": 16
+     "dai_days": 85,
+     "days": 17
+    },
+    {
+     "model": "ネオアイムジャグラーEX",
+     "sa": -15,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "押忍!番長番付",
      "sa": -15,
-     "dai_days": 150,
-     "days": 10
+     "dai_days": 165,
+     "days": 11
     },
     {
-     "model": "スマート沖スロ ニューキングハナハナV",
+     "model": "スマスロ とんでもスキルで異世界放浪メシ",
      "sa": -16,
-     "dai_days": 32,
-     "days": 16
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "L青春ブタ野郎はバニーガール先輩の夢を見ない",
      "sa": -18,
-     "dai_days": 288,
-     "days": 16
-    },
-    {
-     "model": "L ToLOVEるダークネス TRANCE ver.8.7",
-     "sa": -18,
-     "dai_days": 144,
-     "days": 16
+     "dai_days": 306,
+     "days": 17
     },
     {
      "model": "スマスロモンキーターンV",
      "sa": -18,
-     "dai_days": 96,
-     "days": 16
+     "dai_days": 102,
+     "days": 17
     },
     {
-     "model": "Lマジカルハロウィン8",
+     "model": "マイジャグラーV",
      "sa": -18,
-     "dai_days": 48,
-     "days": 16
+     "dai_days": 102,
+     "days": 17
+    },
+    {
+     "model": "スマート沖スロ ニューキングハナハナV",
+     "sa": -18,
+     "dai_days": 34,
+     "days": 17
     },
     {
      "model": "Lパチスロ炎炎ノ消防隊2",
      "sa": -20,
-     "dai_days": 80,
-     "days": 16
-    },
-    {
-     "model": "プリズムナナ",
-     "sa": -20,
-     "dai_days": 80,
-     "days": 16
+     "dai_days": 85,
+     "days": 17
     },
     {
      "model": "スマスロ ハナビ",
      "sa": -20,
-     "dai_days": 80,
-     "days": 16
+     "dai_days": 85,
+     "days": 17
     },
     {
      "model": "スマスロ サンダーV",
      "sa": -20,
-     "dai_days": 80,
-     "days": 16
+     "dai_days": 85,
+     "days": 17
     },
     {
      "model": "ミスタージャグラー",
      "sa": -20,
-     "dai_days": 64,
-     "days": 16
+     "dai_days": 68,
+     "days": 17
     },
     {
      "model": "スマスロ 甲鉄城のカバネリ 海門決戦",
      "sa": -21,
-     "dai_days": 336,
-     "days": 16
+     "dai_days": 357,
+     "days": 17
     },
     {
      "model": "L聖闘士星矢 黄金十二宮",
      "sa": -21,
-     "dai_days": 112,
-     "days": 16
+     "dai_days": 119,
+     "days": 17
+    },
+    {
+     "model": "Lマジカルハロウィン8",
+     "sa": -21,
+     "dai_days": 51,
+     "days": 17
     },
     {
      "model": "Lパチスロ彼女、お借りします",
      "sa": -21,
-     "dai_days": 48,
-     "days": 16
+     "dai_days": 51,
+     "days": 17
+    },
+    {
+     "model": "パチスロ戦国恋姫",
+     "sa": -24,
+     "dai_days": 204,
+     "days": 17
     },
     {
      "model": "マイジャグラーVI",
      "sa": -24,
-     "dai_days": 96,
-     "days": 16
+     "dai_days": 102,
+     "days": 17
+    },
+    {
+     "model": "Lアサルトリリィ",
+     "sa": -24,
+     "dai_days": 66,
+     "days": 11
+    },
+    {
+     "model": "プリズムナナ",
+     "sa": -25,
+     "dai_days": 85,
+     "days": 17
+    },
+    {
+     "model": "L ToLOVEるダークネス TRANCE ver.8.7",
+     "sa": -27,
+     "dai_days": 153,
+     "days": 17
     },
     {
      "model": "スマスロ ラグナドール",
      "sa": -28,
-     "dai_days": 112,
-     "days": 16
+     "dai_days": 119,
+     "days": 17
     },
     {
      "model": "スロットVivy‐Fluorite Eye’s Song‐",
      "sa": -28,
-     "dai_days": 112,
-     "days": 16
-    },
-    {
-     "model": "スマスロ化物語",
-     "sa": -30,
-     "dai_days": 96,
-     "days": 16
-    },
-    {
-     "model": "Lアサルトリリィ",
-     "sa": -30,
-     "dai_days": 60,
-     "days": 10
-    },
-    {
-     "model": "スマスロ痛いのは嫌なので防御力に極振りしたいと思います。",
-     "sa": -32,
-     "dai_days": 67,
-     "days": 16
+     "dai_days": 119,
+     "days": 17
     },
     {
      "model": "L少女☆歌劇 レヴュースタァライト -The SLOT-",
      "sa": -34,
-     "dai_days": 130,
-     "days": 16
+     "dai_days": 137,
+     "days": 17
+    },
+    {
+     "model": "スマスロ化物語",
+     "sa": -36,
+     "dai_days": 102,
+     "days": 17
+    },
+    {
+     "model": "スマスロ痛いのは嫌なので防御力に極振りしたいと思います。",
+     "sa": -37,
+     "dai_days": 72,
+     "days": 17
     },
     {
      "model": "戦国コレクション6",
-     "sa": -36,
-     "dai_days": 76,
-     "days": 16
-    },
-    {
-     "model": "L邪神ちゃんドロップキック",
-     "sa": -39,
-     "dai_days": 124,
-     "days": 16
-    },
-    {
-     "model": "スマスロ獣王",
      "sa": -40,
      "dai_days": 80,
-     "days": 16
+     "days": 17
+    },
+    {
+     "model": "真打 吉宗",
+     "sa": -44,
+     "dai_days": 68,
+     "days": 17
     },
     {
      "model": "スマスロ リコリス・リコイル",
      "sa": -45,
-     "dai_days": 240,
-     "days": 16
+     "dai_days": 255,
+     "days": 17
+    },
+    {
+     "model": "スマスロ獣王",
+     "sa": -45,
+     "dai_days": 85,
+     "days": 17
+    },
+    {
+     "model": "L邪神ちゃんドロップキック",
+     "sa": -46,
+     "dai_days": 131,
+     "days": 17
     },
     {
      "model": "Lパチスロ ゴジラ対エヴァンゲリオン2",
      "sa": -48,
-     "dai_days": 128,
-     "days": 16
-    },
-    {
-     "model": "真打 吉宗",
-     "sa": -48,
-     "dai_days": 64,
-     "days": 16
-    },
-    {
-     "model": "スロット ワールドダイスター",
-     "sa": -56,
-     "dai_days": 128,
-     "days": 16
-    },
-    {
-     "model": "スマスロ モンスターハンターライズ:サンブレイク",
-     "sa": -57,
-     "dai_days": 134,
-     "days": 16
+     "dai_days": 136,
+     "days": 17
     },
     {
      "model": "L魔法少女にあこがれて",
      "sa": -60,
-     "dai_days": 189,
-     "days": 16
+     "dai_days": 200,
+     "days": 17
+    },
+    {
+     "model": "スロット ワールドダイスター",
+     "sa": -64,
+     "dai_days": 136,
+     "days": 17
+    },
+    {
+     "model": "スマスロ モンスターハンターライズ:サンブレイク",
+     "sa": -65,
+     "dai_days": 142,
+     "days": 17
     },
     {
      "model": "L戦国乙女5 業火を穿つ宿焔の双刃",
      "sa": -70,
-     "dai_days": 560,
-     "days": 16
+     "dai_days": 595,
+     "days": 17
     },
     {
      "model": "Lバンドリ！",
      "sa": -72,
-     "dai_days": 162,
-     "days": 16
-    },
-    {
-     "model": "スマスロ ミリオンゴッド-神々の軌跡-",
-     "sa": -77,
-     "dai_days": 112,
-     "days": 16
+     "dai_days": 171,
+     "days": 17
     },
     {
      "model": "Lソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
      "sa": -80,
-     "dai_days": 128,
-     "days": 16
+     "dai_days": 136,
+     "days": 17
+    },
+    {
+     "model": "スマスロ ミリオンゴッド-神々の軌跡-",
+     "sa": -84,
+     "dai_days": 119,
+     "days": 17
     },
     {
      "model": "L東京喰種",
      "sa": -102,
-     "dai_days": 294,
-     "days": 16
+     "dai_days": 309,
+     "days": 17
     },
     {
      "model": "スマスロ とある魔術の禁書目録2",
      "sa": -111,
-     "dai_days": 180,
-     "days": 16
+     "dai_days": 189,
+     "days": 17
     },
     {
      "model": "スロット ソードアート・オンラインⅡ",
      "sa": -216,
-     "dai_days": 288,
-     "days": 16
+     "dai_days": 306,
+     "days": 17
     }
    ]
   },
